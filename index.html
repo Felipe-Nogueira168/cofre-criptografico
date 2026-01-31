@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Cofre Criptográfico</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🔐 Cofre Criptográfico</h1>
+    
+    <div class="container">
+        <h3>Mensagem Original:</h3>
+        <textarea id="texto-original" placeholder="Digite sua mensagem aqui..."></textarea>
+
+        <div class="botoes">
+            <button onclick="criptografar()">🔒 Criptografar</button>
+            <button onclick="descriptografar()">🔓 Descriptografar</button>
+        </div>
+
+        <h3>Resultado:</h3>
+        <textarea id="texto-resultado" readonly placeholder="O resultado aparecerá aqui..."></textarea>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

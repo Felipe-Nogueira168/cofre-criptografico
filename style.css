@@ -1,0 +1,66 @@
+/* Fundo preto profundo para parecer um terminal */
+body {
+    background-color: #0d0d0d;
+    color: #00ff41; /* Verde clássico de hacker */
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    text-shadow: 0 0 10px #00ff41;
+    margin-bottom: 30px;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    background: #1a1a1a;
+    padding: 20px;
+    border: 2px solid #00ff41;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 255, 65, 0.2);
+}
+
+/* Estilizando as caixas de texto grandes */
+textarea {
+    width: 90%;
+    height: 100px;
+    background-color: #000;
+    color: #00ff41;
+    border: 1px solid #00ff41;
+    border-radius: 5px;
+    padding: 10px;
+    font-size: 16px;
+    resize: none; /* Impede o usuário de bagunçar o tamanho da caixa */
+    margin-bottom: 20px;
+}
+
+/* Efeito de brilho quando clicar na caixa */
+textarea:focus {
+    outline: none;
+    box-shadow: 0 0 10px #00ff41;
+}
+
+.botoes {
+    margin-bottom: 20px;
+}
+
+/* Botões com estilo moderno e neon */
+button {
+    background-color: #00ff41;
+    color: #000;
+    border: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+    margin: 5px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #000;
+    color: #00ff41;
+    box-shadow: 0 0 15px #00ff41;
+}
